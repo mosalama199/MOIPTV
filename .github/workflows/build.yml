@@ -11,14 +11,17 @@ jobs:
   build-windows:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
-      - run: npm install
-      - run: npm run dist:win
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build Windows installer
+        run: npm run dist:win
 
       - uses: actions/upload-artifact@v4
         with:
@@ -28,14 +31,17 @@ jobs:
   build-linux:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
 
-      - run: npm install
-      - run: npm run dist:linux
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build Linux installer
+        run: npm run dist:linux
 
       - uses: actions/upload-artifact@v4
         with:
