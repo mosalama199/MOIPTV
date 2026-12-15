@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "A simple desktop IPTV player for Windows and Linux",
   "main": "main.js",
-  "author": "Simple IPTV Player",
+  "author": "author": {
+  "name": "Simple IPTV Player",
+  "email": "iptv@example.com"
+},
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
