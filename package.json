@@ -2,8 +2,9 @@
   "name": "simple-iptv-player",
   "version": "1.0.0",
   "description": "A simple desktop IPTV player for Windows and Linux",
+  "desktopName": "com.simpleiptv.player",
   "main": "main.js",
-  "author": "Simple IPTV Player",
+  "author": "Simple IPTV Player <support@example.com>",
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
@@ -44,7 +45,8 @@
         "deb"
       ],
       "category": "AudioVideo",
-      "executableName": "simple-iptv-player"
+      "executableName": "simple-iptv-player",
+      "syncDesktopName": true
     }
   }
 }
