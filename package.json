@@ -3,10 +3,7 @@
   "version": "1.0.0",
   "description": "A simple desktop IPTV player for Windows and Linux",
   "main": "main.js",
-  "author": "author": {
-  "name": "Simple IPTV Player",
-  "email": "iptv@example.com"
-},
+  "author": "Simple IPTV Player",
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
@@ -31,18 +28,23 @@
     ],
     "asar": true,
     "win": {
-      "target": ["nsis"]
+      "target": [
+        "nsis"
+      ]
     },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
-   "linux": {
-  "target": ["AppImage", "deb"],
-  "category": "AudioVideo",
-  "executableName": "simple-iptv-player",
-  "maintainer": "Simple IPTV Player <iptv@example.com>",
-  "desktopName": "Simple IPTV Player",
-  "syncDesktopName": true
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "AudioVideo",
+      "executableName": "simple-iptv-player"
+    }
+  }
 }
